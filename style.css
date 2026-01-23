@@ -1,4 +1,51 @@
-.completed {
+.completed span {
     text-decoration: line-through;
-    opacity: 0.6;
+    opacity: 0.5;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: darkgray;
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+
+    background-color: bisque;
+    border-radius: 10px;
+    box-shadow: antiquewhite;
+}
+
+.add-task {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-task input {
+    flex: 1;
+    padding: 10px;
+}
+
+.add-task button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#taskList {
+  padding: 0;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 8px;
+  margin-bottom: 8px;
+
+  border: 1px solid #ddd;
+  border-radius: 6px;
 }
